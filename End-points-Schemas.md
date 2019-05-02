@@ -50,8 +50,6 @@
 
 * giving all comments in specific day range:
 `/api/comments?date=2019-12-02&range=3`
-* date: first day inclusive
-* range: length inclusive
 
 
 ## entity: post
@@ -70,8 +68,8 @@
 `/api/posts?page=1&perPage=10`
 
 
-## entity: profile
-* `/api/profiles/<id>`
+## entity: student
+* `/api/student/<id>`
 ```
 {
   "supervisor": {},
