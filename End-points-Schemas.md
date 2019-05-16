@@ -58,6 +58,7 @@
 {
   "createDate": "Date",
   "supervisor": {},
+  "classId": int
   "content": {
     "image": "url",
     "text": "some text"
