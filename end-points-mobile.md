@@ -1,5 +1,3 @@
-# Welcome to the back-end echemas wiki!
-
 ## entity: course
 * `/api/courses/<id>?startDate=2019-09-23`
 ```
