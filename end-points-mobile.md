@@ -14,25 +14,56 @@
 
 
 ## entity: card
-* `/api/cards/<id>`
 ```
 {
-  "course": {},
-  "duration": "123",
-  "startTime": "Date",
-  "date": "Date",
+  "id": "guid",
+  "course": {
+     "title" : "",
+     "color": "#123512"
+   },
+  "duration": "123", # minute
+  "startTime": "Date", # nullable
+  "dueDate": "Date",
   "description": "desc",
-  "type": "todo|burned|expired|backward",
-  "isDone": false,
-  "isExpired": false,
-  "isEditable": false,
+  "done": false,
+  "expired": false,
+  "editable": false,
   "supervisorCreated": true
 }
 ```
-* giving all cards in specific day range:
-`/api/cards?date=2019-12-02&range=3`
-* date: first day inclusive
-* range: length inclusive
+* get all cards in specific day range (inclusive):
+`GET cards/2019-12-02/3`
+
+* edit (done) card
+`PUT cards/id`
+```
+{
+  "course": {
+     "title" : "",
+     "color": "#123512"
+   },
+  "duration": "123", # minute
+  "startTime": "Date", # nullable
+  "dueDate": "Date",
+  "description": "desc",
+  "done": true,
+}
+```
+
+* create card
+`POST cards/`
+```
+{
+  "course": {
+     "title" : "",
+     "color": "#123512"
+   },
+  "duration": "123", # minute
+  "startTime": "Date", # nullable
+  "dueDate": "Date",
+  "description": "desc",
+}
+```
 
 ## entity: comment
 * `/api/comments/<id>`
