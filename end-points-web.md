@@ -1,5 +1,5 @@
 ## entity: card
-```json
+```
 {
   "id": "guid"
   "courseId": "guid",
