@@ -56,6 +56,7 @@ http://172.17.3.71:8080/api/supervisor/...
 {
   "id": "guid"
   "date": "Date",
+  "creationTime": "Date",
   "text": "some text",
   "studentId": "guid",
 }
