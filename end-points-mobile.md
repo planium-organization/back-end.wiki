@@ -51,66 +51,15 @@
 }
 ```
 
-
-
-## entity: course
-* `/api/course/<id>?startDate=2019-09-23`
-```
-{
-  "color": "#123456",
-  "title": "Physics",
-  "totalTime": 123,
-  "totalGoal": 123
-}
-```
-* giving all courses in specific day range:
-`/api/course?startDate=2019-12-02`
-* date: first day
-
-
-
 ## entity: comment
-* `/api/comment/<id>`
 ```
 {
-  "creationTime": "Date",
+  "id": "guid"
   "date": "Date",
-  "supervisorId": "Guid",
-  "text": "some text"
-}
-```
-
-* giving all comments in specific day range:
-`/api/comment?date=2019-12-02&range=3`
-
-
-## entity: post
-* `/api/post/<id>`
-```
-{
   "creationTime": "Date",
-  "supervisor": {},
-  "classId": int
-  "content": {
-    "image": "url",
-    "text": "some text"
-  }
+  "text": "some text",
+  "studentId": "guid",
 }
 ```
-* giving all posts in paginated foramt:
-`/api/posts?page=1&perPage=10`
-
-
-## entity: student
-* `/api/student/<id>`
-```
-{
-  "supervisor": {},
-  "image": "url",
-  "fullName": "Amir Ehsandar",
-  "schoolName": "Allame",
-  "email": "ehsan@folan",
-  "major": "Riazi",
-  "supervisorCode": "gesgeheghaehbaet"
-}
-```
+* get all comments of a day with pagination:
+`GET comment/2019-12-02/page(0 based)/count`
