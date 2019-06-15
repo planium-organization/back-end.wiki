@@ -73,10 +73,9 @@
 * `/api/comment/<id>`
 ```
 {
-  "createDate": "Date",
-  "onDay": "Date",
-  "supervisor": {},
-  "isSeen": false,
+  "creationTime": "Date",
+  "date": "Date",
+  "supervisorId": "Guid",
   "text": "some text"
 }
 ```
@@ -89,7 +88,7 @@
 * `/api/post/<id>`
 ```
 {
-  "createDate": "Date",
+  "creationTime": "Date",
   "supervisor": {},
   "classId": int
   "content": {
