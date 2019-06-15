@@ -2,7 +2,10 @@
 ```
 {
   "id": "guid"
-  "courseId": "guid",
+  "course": {
+     "title" : "",
+     "color": "#123512"
+   },
   "duration": "timespan",
   "startTime": "date"
   "dueDate": "date"
@@ -19,7 +22,10 @@
 `POST cards/`
 ```
 {
-  "courseId": "guid",
+  "course": {
+     "title" : "",
+     "color": "#123512"
+   },
   "duration": "timespan",
   "startTime": "date"
   "description": "desc",
@@ -31,7 +37,10 @@
 `PUT cards/studentId/cardId/`
 ```
 {
-  "courseId": "guid",
+   "course": {
+     "title" : "",
+     "color": "#123512"
+   },
   "duration": "timespan",
   "startTime": "date"
   "description": "desc",
