@@ -51,7 +51,7 @@
 }
 ```
 * delete card
-`DELETE cards/id`
+`DELETE card/id`
 
 ## entity: comment
 ```
