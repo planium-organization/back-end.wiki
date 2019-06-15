@@ -1,3 +1,5 @@
+/api/supervisor/...
+
 ## entity: card
 ```
 {
