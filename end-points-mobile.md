@@ -18,10 +18,10 @@
 }
 ```
 * get all cards in specific day range (inclusive):
-`GET cards/2019-12-02/3`
+`GET card/2019-12-02/3`
 
 * edit (done) card
-`PUT cards/id`
+`PUT card/id`
 ```
 {
   "course": {
@@ -37,7 +37,7 @@
 ```
 
 * create card
-`POST cards/`
+`POST card/`
 ```
 {
   "course": {
