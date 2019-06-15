@@ -1,20 +1,4 @@
 /api/student/...
-
-## entity: course
-* `/api/courses/<id>?startDate=2019-09-23`
-```
-{
-  "color": "#123456",
-  "title": "Physics",
-  "totalTime": 123,
-  "totalGoal": 123
-}
-```
-* giving all courses in specific day range:
-`/api/courses?startDate=2019-12-02`
-* date: first day
-
-
 ## entity: card
 ```
 {
@@ -66,6 +50,24 @@
   "description": "desc",
 }
 ```
+
+
+
+## entity: course
+* `/api/courses/<id>?startDate=2019-09-23`
+```
+{
+  "color": "#123456",
+  "title": "Physics",
+  "totalTime": 123,
+  "totalGoal": 123
+}
+```
+* giving all courses in specific day range:
+`/api/courses?startDate=2019-12-02`
+* date: first day
+
+
 
 ## entity: comment
 * `/api/comments/<id>`
