@@ -8,8 +8,8 @@
   "dueDate": "date"
   "description": "desc",
   "done": false,
-  "expired": false,
-  "editable": false,
+  "expired": false, # due date < today
+  "editable": false, # done or expired
   "supervisorCreated": true
 }
 ```
