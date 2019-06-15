@@ -50,6 +50,8 @@
   "description": "desc",
 }
 ```
+* delete card
+`DELETE cards/id`
 
 ## entity: comment
 ```
