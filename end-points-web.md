@@ -1,24 +1,8 @@
-## entity: course
-* `/api/courses/<id>?startDate=2019-09-23`
-```
-{
-  "color": "#123456",
-  "title": "Physics",
-  "totalTime": 123,
-  "totalGoal": 123
-}
-```
-* giving all courses in specific day range:
-`/api/courses?startDate=2019-12-02`
-* date: first day
-
-
 ## entity: card
-* `/api/cards/<id>`
-```
+```json
 {
   "id": "guid"
-  "course": {},
+  "courseId": "guid",
   "duration": "timespan",
   "startTime": "date"
   "dueDate": "date"
@@ -29,13 +13,13 @@
   "supervisorCreated": true
 }
 ```
-* get all cards in specific day range (inclusive):
-`GET /api/cards/2019-12-02/7`
+* get all cards in specific day range (inclusive): array of 7 arrays (one for each day)
+`GET cards/2019-12-02/7`
 * create new card
-`POST /api/cards/`
+`POST cards/`
 ```
 {
-  "course": {},
+  "courseId": "guid",
   "duration": "timespan",
   "startTime": "date"
   "description": "desc",
@@ -44,66 +28,36 @@
 }
 ```
 * edit card
-`PUT /api/cards/studentId/cardId/`
+`PUT cards/studentId/cardId/`
 ```
 {
-  "course": {},
+  "courseId": "guid",
   "duration": "timespan",
   "startTime": "date"
   "description": "desc",
 }
 ```
 * delete card
-`DELETE /api/cards/studentId/cardId`
+`DELETE /cards/studentId/cardId`
 
 ## entity: comment
-* `/api/comments/<id>`
 ```
 {
-  "createDate": "Date",
-  "isSeen": false,
-  "text": "some text"
+  "id": "guid"
+  "date": "Date",
+  "text": "some text",
+  "studentId": "guid",
 }
 ```
-
 * giving all comments in specific day range:
-`/api/comments?date=2019-12-02&range=7`
+`GET comments/2019-12-02/7`
 
-
-## entity: post
-* `/api/posts/<id>`
+* create comment
+`POST comments/`
 ```
 {
-  "createDate": "Date",
-  "supervisor": {},
-  "classId": int
-  "content": {
-    "image": "url",
-    "text": "some text"
-  }
-}
-```
-* giving all posts in paginated foramt:
-`/api/posts?page=1&perPage=10`
-
-
-## entity: student
-* `/api/student/<id>`
-```
-{
-  "ID":"76764",
-  "image": "url",
-  "fullName": "Amir Ehsandar",
-  "schoolName": "Allame",
-  "major": "Riazi",
-}
-```
-
-## entity: Class
-* `/api/Class/<id>`
-```
-{
-  "ID": "726378",
-  "Name": "4 e Tajrobi",
+  "date": "Date",
+  "text": "some text",
+  "studentId": "guid",
 }
 ```
