@@ -58,16 +58,17 @@ http://172.17.3.71:8080/api/supervisor/...
   "date": "Date",
   "creationTime": "Date",
   "text": "some text",
-  "studentId": "guid",
+  "studentId": "guid"
 }
 ```
-* giving all comments in specific day range:
-`GET comment/2019-12-02/7`
+* get all comments of a day with pagination:
+`GET comment/2019-12-02/page (0 based)/count`
 
 * create comment
 `POST comment/`
 ```
 {
+  "id" : "guid",
   "date": "Date",
   "text": "some text",
   "studentId": "guid",
