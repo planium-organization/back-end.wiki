@@ -17,16 +17,44 @@
 * `/api/cards/<id>`
 ```
 {
+  "id": "guid"
   "course": {},
-  "duration": "123",
+  "duration": "timespan",
+  "startTime": "date"
+  "dueDate": "date"
   "description": "desc",
-  "isDone": false,
+  "done": false,
+  "expired": false,
+  "editable": false,
   "supervisorCreated": true
 }
 ```
-* giving all cards in specific day range:
-`/api/cards?date=2019-12-02&range=7`
-* range: length inclusive
+* get all cards in specific day range (inclusive):
+`GET /api/cards/2019-12-02/7`
+* create new card
+`POST /api/cards/`
+```
+{
+  "course": {},
+  "duration": "timespan",
+  "startTime": "date"
+  "description": "desc",
+  "dueDate": "date",
+  "studentId" "guid"
+}
+```
+* edit card
+`PUT /api/cards/studentId/cardId/`
+```
+{
+  "course": {},
+  "duration": "timespan",
+  "startTime": "date"
+  "description": "desc",
+}
+```
+* delete card
+`DELETE /api/cards/studentId/cardId`
 
 ## entity: comment
 * `/api/comments/<id>`
