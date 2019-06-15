@@ -19,9 +19,9 @@ http://172.17.3.71:8080/api/supervisor/...
 }
 ```
 * get all cards in specific day range (inclusive): array of 7 arrays (one for each day)
-`GET cards/2019-12-02/7`
+`GET card/2019-12-02/7`
 * create new card
-`POST cards/`
+`POST card/`
 ```
 {
   "course": {
@@ -36,7 +36,7 @@ http://172.17.3.71:8080/api/supervisor/...
 }
 ```
 * edit card
-`PUT cards/studentId/cardId/`
+`PUT card/studentId/cardId/`
 ```
 {
    "course": {
@@ -49,7 +49,7 @@ http://172.17.3.71:8080/api/supervisor/...
 }
 ```
 * delete card
-`DELETE /cards/studentId/cardId`
+`DELETE card/studentId/cardId`
 
 ## entity: comment
 ```
@@ -62,10 +62,10 @@ http://172.17.3.71:8080/api/supervisor/...
 }
 ```
 * giving all comments in specific day range:
-`GET comments/2019-12-02/7`
+`GET comment/2019-12-02/7`
 
 * create comment
-`POST comments/`
+`POST comment/`
 ```
 {
   "date": "Date",
