@@ -1,3 +1,5 @@
+/api/student/...
+
 ## entity: course
 * `/api/courses/<id>?startDate=2019-09-23`
 ```
