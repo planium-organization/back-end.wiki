@@ -30,6 +30,7 @@ new ApplicationUser
                 }
 ```
 ## Card
+```C#
 new Card
                 {
                     CourseId = Guid.Parse("eeee1111-1111-1111-1111-111111111112"),
@@ -73,7 +74,9 @@ new Card
                     Status = CardStatus.Todo,
                     StudentId = Guid.Parse("bbbb2222-1111-1111-1111-111111111111")
                 }
+‍‍‍‍‍```
 ## Comment
+```C#
 new Comment
                 {
                     Id = Guid.Parse("dddd1111-1111-1111-1111-111111111111"),
@@ -91,3 +94,4 @@ new Comment
                     Text = "comment text 2",
                     StudentId = Guid.Parse("bbbb2222-1111-1111-1111-111111111111")
                 }
+```
