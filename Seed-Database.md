@@ -5,6 +5,7 @@ Guid SupervisorIdTmp = Guid.Parse("bbbb1111-1111-1111-1111-111111111111");
  Guid StudentIdTmp = Guid.Parse("bbbb2222-1111-1111-1111-111111111111");
 
 ## User (Supervisor and Student)
+```C#
 new ApplicationUser
                 {
                     Id = SupervisorIdTmp,
@@ -27,7 +28,7 @@ new ApplicationUser
                     PasswordHash = hasher.HashPassword(null, "student123"),
                     SecurityStamp = string.Empty
                 }
-
+```
 ## Card
 new Card
                 {
