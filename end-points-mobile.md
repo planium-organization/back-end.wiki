@@ -65,3 +65,17 @@
 ```
 * get all comments of a day with pagination:
 `GET comment/2019-12-02/page(0 based)/count`
+
+## entity: AlalysisData
+```
+{
+  "course": {
+    "color": "#fff",
+    "title": "biology"
+  },
+  "totalTime": "123",
+  "totalDoneTime": "123"
+}
+```
+* get all analysis data within a week
+
