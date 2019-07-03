@@ -74,3 +74,36 @@ http://172.17.3.71:8080/api/supervisor/...
   "studentId": "guid",
 }
 ```
+## entity: class
+```
+{
+  "id": "guid",
+  "supurvisorId" : "guid",
+  "name": "text",
+  "schoolName": "text",
+  "token": "text"
+}
+```
+* get all classes of the logged in supervisor:
+`GET class/`
+```
+* create class
+`POST class/`
+```
+{
+  "name": "text",
+  "schoolName": "text",
+}
+```
+* delete class
+`DELETE class/id`
+```
+## entity: course
+```
+{
+  "id": "guid",
+  "title": "text",
+  "color": "text",
+  "studentId": "guid"
+}
+```
