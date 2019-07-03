@@ -88,7 +88,6 @@ http://172.17.3.71:8080/api/supervisor/...
 `POST channelPost/`
 ```
 {
-  "creationTime": "Date",
   "image": "text",
   "text": "some text",
   "classId": "guid",
