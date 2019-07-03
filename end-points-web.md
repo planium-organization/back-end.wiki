@@ -66,7 +66,6 @@ http://172.17.3.71:8080/api/supervisor/...
 `POST comment/`
 ```
 {
-  ### "id" : "guid",
   "date": "Date",
   "text": "some text",
   "studentId": "guid",
