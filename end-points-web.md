@@ -66,13 +66,39 @@ http://172.17.3.71:8080/api/supervisor/...
 `POST comment/`
 ```
 {
-  "id" : "guid",
+  ### "id" : "guid",
   "date": "Date",
   "text": "some text",
   "studentId": "guid",
 }
 ```
-## entity: Class
+## entity: channelPost
+```
+{
+  "id": "guid"
+  "creationTime": "Date",
+  "text": "some text",
+  "image": "text"
+  "classId": "guid"
+}
+```
+* get all channelPosts of a class with pagination:
+`GET channelPost/classId/page (0 based)/count`
+
+* create channelPost
+`POST channelPost/`
+```
+{
+  "creationTime": "Date",
+  "image": "text",
+  "text": "some text",
+  "classId": "guid",
+}
+```
+* delete channelPost
+`DELETE channelPost/id`
+
+## entity: class
 ```
 {
   "id": "guid",
@@ -83,7 +109,7 @@ http://172.17.3.71:8080/api/supervisor/...
 ```
 * get all classes of the logged in supervisor:
 `GET class/`
-```
+
 * create class
 `POST class/`
 ```
@@ -94,8 +120,8 @@ http://172.17.3.71:8080/api/supervisor/...
 ```
 * delete class
 `DELETE class/id`
-```
-## entity: Course
+
+## entity: course
 ```
 {
   "id": "guid",
@@ -104,7 +130,7 @@ http://172.17.3.71:8080/api/supervisor/...
   "studentId": "guid"
 }
 ```
-## entity: Student
+## entity: student
 ```
 {
   "id": "guid",
