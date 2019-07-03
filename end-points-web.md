@@ -29,7 +29,6 @@ http://172.17.3.71:8080/api/supervisor/...
      "color": "#123512"
    },
   "duration": "timespan",
-  "startTime": "date"
   "description": "desc",
   "dueDate": "date",
   "studentId" "guid"
@@ -44,7 +43,6 @@ http://172.17.3.71:8080/api/supervisor/...
      "color": "#123512"
    },
   "duration": "timespan",
-  "startTime": "date"
   "description": "desc",
 }
 ```
@@ -74,11 +72,10 @@ http://172.17.3.71:8080/api/supervisor/...
   "studentId": "guid",
 }
 ```
-## entity: class
+## entity: Class
 ```
 {
   "id": "guid",
-  "supurvisorId" : "guid",
   "name": "text",
   "schoolName": "text",
   "token": "text"
@@ -98,7 +95,7 @@ http://172.17.3.71:8080/api/supervisor/...
 * delete class
 `DELETE class/id`
 ```
-## entity: course
+## entity: Course
 ```
 {
   "id": "guid",
@@ -107,3 +104,15 @@ http://172.17.3.71:8080/api/supervisor/...
   "studentId": "guid"
 }
 ```
+## entity: Student
+```
+{
+  "id": "guid",
+  "name": "text",
+  "schoolName": "text",
+  "major": "text",
+  "courseList": ["course"{}]
+}
+```
+* get all students in a specific class of the logged in supervisor:
+## !!! needs attention
