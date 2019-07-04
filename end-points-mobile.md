@@ -87,8 +87,8 @@
   "totalDoneTime": "123"},...
 ]
 ```
-* get all analysis data within a week
-`GET analysis/date`
+* get all analysis data within a range
+`GET analysis/date/range`
 
 ## entity: channelPost
 ```
