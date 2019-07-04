@@ -3,10 +3,7 @@
 ```
 {
   "id": "guid",
-  "course": {
-     "title" : "",
-     "color": "#123512"
-   },
+  "course": {  },
   "duration": "123", # minute
   "startTime": "Date", # nullable
   "dueDate": "Date",
@@ -24,10 +21,7 @@
 `PUT card/id`
 ```
 {
-  "course": {
-     "title" : "",
-     "color": "#123512"
-   },
+  "courseId": "guid",
   "duration": "123", # minute
   "startTime": "Date", # nullable
   "dueDate": "Date",
@@ -40,10 +34,7 @@
 `POST card/`
 ```
 {
-  "course": {
-     "title" : "",
-     "color": "#123512"
-   },
+  "courseId": "Guid",
   "duration": "123", # minute
   "startTime": "Date", # nullable
   "dueDate": "Date",
@@ -53,29 +44,96 @@
 * delete card
 `DELETE card/id`
 
+## entity: course
+```
+{
+  "id": "guid",
+  "title": "string",
+  "color": "#413312"
+}
+```
+* get all courses:
+`GET course/`
+
+* edit course
+`PUT course/id`
+```
+{
+  "title": "string",
+  "color": "#413312"
+}
+```
+
 ## entity: comment
 ```
 {
-  "id": "guid"
+  "id": "guid",
   "date": "Date",
   "creationTime": "Date",
   "text": "some text",
-  "studentId": "guid",
 }
 ```
 * get all comments of a day with pagination:
 `GET comment/2019-12-02/page(0 based)/count`
 
-## entity: AlalysisData
+## entity: AnalysisData
 ```
-{
-  "course": {
+[
+  {"course": {
     "color": "#fff",
     "title": "biology"
   },
   "totalTime": "123",
-  "totalDoneTime": "123"
-}
+  "totalDoneTime": "123"},...
+]
 ```
 * get all analysis data within a week
+`GET analysis/date`
+
+## entity: channelPost
+```
+{
+  "id": "guid"
+  "creationTime": "Date",
+  "text": "some text",
+  "image": "text"
+}
+```
+* get all channelPosts of class with pagination:
+`GET channelPost/classId/page (0 based)/count`
+
+## entity: schoolClass
+```
+{
+  "id": "guid",
+  "name": "text",
+  "schoolName": "text",
+  "token": "text"
+}
+```
+* get schoolClass data
+`GET schoolClass/`
+
+* join class
+`POST schoolClass/token`
+
+* leave class
+`DELETE schoolClass/`
+
+###TODO
+## entity: Student
+```
+{
+   "id: "guid",
+   "name": "string",
+   "email": "string",
+}
+```
+
+
+
+
+
+
+
 
