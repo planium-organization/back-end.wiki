@@ -1,4 +1,4 @@
-http://172.17.3.71:8080/api/supervisor/...
+/api/supervisor/...
 
 ## entity: card
 ```
@@ -24,10 +24,7 @@ http://172.17.3.71:8080/api/supervisor/...
 `POST card/`
 ```
 {
-  "course": {
-     "title" : "",
-     "color": "#123512"
-   },
+  "courseId": "guid". 
   "duration": "timespan",
   "description": "desc",
   "dueDate": "date",
@@ -38,16 +35,38 @@ http://172.17.3.71:8080/api/supervisor/...
 `PUT card/studentId/cardId/`
 ```
 {
-   "course": {
-     "title" : "",
-     "color": "#123512"
-   },
+   "courseId": "guid",
   "duration": "timespan",
   "description": "desc",
 }
 ```
 * delete card
 `DELETE card/studentId/cardId`
+
+## entity: course
+```
+{
+  "id": "guid",
+  "title": "string",
+  "color": "#413312"
+}
+```
+* get all courses
+`GET /courses`
+
+* get all courses of a student:
+`GET /course/student/studentId`
+
+* edit course
+`PUT course/id`
+```
+{
+  "title": "string",
+  "color": "#413312"
+}
+```
+
+
 
 ## entity: comment
 ```
