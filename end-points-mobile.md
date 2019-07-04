@@ -108,7 +108,8 @@
   "id": "guid",
   "name": "text",
   "schoolName": "text",
-  "token": "text"
+  "token": "text",
+  "supervisorName": "string"
 }
 ```
 * get schoolClass data
