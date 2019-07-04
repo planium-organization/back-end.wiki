@@ -96,7 +96,7 @@ http://172.17.3.71:8080/api/supervisor/...
 * delete channelPost
 `DELETE channelPost/id`
 
-## entity: class
+## entity: schoolClass
 ```
 {
   "id": "guid",
@@ -105,19 +105,19 @@ http://172.17.3.71:8080/api/supervisor/...
   "token": "text"
 }
 ```
-* get all classes of the logged in supervisor:
-`GET class/`
+* get all schoolClasses of the logged in supervisor:
+`GET schoolClass/`
 
 * create class
-`POST class/`
+`POST schoolClass/`
 ```
 {
   "name": "text",
   "schoolName": "text",
 }
 ```
-* delete class
-`DELETE class/id`
+* delete schoolClass
+`DELETE schoolClass/id`
 
 ## entity: course
 ```
