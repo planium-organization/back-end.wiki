@@ -159,3 +159,27 @@
 ```
 * get all students in a specific class of the logged in supervisor:
 ## !!! needs attention
+
+## Register
+```
+{
+   "email": "string",
+   "password": "string",
+   "role": "supervisor"
+}
+```
+`POST /api/shared/account/register`
+
+## Login
+```
+{
+    "email": "string",
+    "password": "string"
+}
+```
+`POST /api/shared/account/login`
+* test: `GET /api/shared/user/name`
+
+## Logout
+`POST /api/shared/account/logout`
+
