@@ -121,15 +121,28 @@
 * leave class
 `DELETE schoolClass/`
 
-###TODO
-## entity: Student
+## Register
 ```
 {
-   "id: "guid",
-   "name": "string",
    "email": "string",
+   "password": "string",
+   "role": "student"
 }
 ```
+`POST /api/shared/account/register`
+
+## Login
+```
+{
+    "email": "string",
+    "password": "string"
+}
+```
+`POST /api/shared/account/login`
+* test: `GET /api/shared/user/name`
+
+## Logout
+`POST /api/shared/account/logout`
 
 
 
