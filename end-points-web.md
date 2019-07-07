@@ -74,12 +74,11 @@
   "id": "guid"
   "date": "Date",
   "creationTime": "Date",
-  "text": "some text",
-  "studentId": "guid"
+  "text": "some text"
 }
 ```
-* get all comments of a day with pagination:
-`GET comment/2019-12-02/page (0 based)/count`
+* get all comments of a student in a day with pagination:
+`GET comment/studentId/2019-12-02/page (0 based)/count`
 
 * create comment
 `POST comment/`
