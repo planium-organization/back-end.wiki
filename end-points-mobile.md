@@ -116,7 +116,12 @@
 `GET schoolClass/`
 
 * join class
-`POST schoolClass/token`
+`POST schoolClass/join`
+```
+{
+  "token": "125512"
+}
+```
 
 * leave class
 `DELETE schoolClass/`
