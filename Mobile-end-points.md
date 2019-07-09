@@ -55,6 +55,15 @@
 * get all courses:
 `GET course/`
 
+* create course
+`POST course/`
+```
+{
+  "title": "string",
+  "color": "#413312"
+}
+```
+
 * edit course
 `PUT course/id`
 ```
@@ -123,6 +132,7 @@
 }
 ```
 
+### no leave class was mentioned for student
 * leave class
 `DELETE schoolClass/`
 
