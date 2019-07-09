@@ -19,7 +19,7 @@
 }
 ```
 * get all cards in specific day range (inclusive): array of 7 arrays (one for each day)
-`GET card/2019-12-02/7`
+`GET card/studentId/2019-12-02/7`
 * create new card
 `POST card/`
 ```
@@ -52,11 +52,22 @@
 }
 ```
 * get all courses
-`GET /courses`
+`GET /course`
 
 * get all courses of a student:
 `GET /course/student/studentId`
 
+* create course
+`POST course/`
+```
+{
+"title": "string",
+  "color": "#413312"
+}
+```
+
+
+### no edit course was mentioned for supervisor
 * edit course
 `PUT course/id`
 ```
@@ -65,8 +76,6 @@
   "color": "#413312"
 }
 ```
-
-
 
 ## entity: comment
 ```
@@ -89,6 +98,7 @@
   "studentId": "guid",
 }
 ```
+
 ## entity: channelPost
 ```
 {
@@ -139,15 +149,20 @@
 * delete schoolClass
 `DELETE schoolClass/id`
 
-## entity: course
+## entity: AnalysisData
 ```
-{
-  "id": "guid",
-  "title": "text",
-  "color": "text",
-  "studentId": "guid"
-}
+[
+  {"course": {
+    "color": "#fff",
+    "title": "biology"
+  },
+  "totalTime": "123",
+  "totalDoneTime": "123"},...
+]
 ```
+* get all analysis data within a range
+`GET analysis/studentId/date/range`
+
 ## entity: student
 ```
 {
