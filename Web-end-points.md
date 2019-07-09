@@ -61,7 +61,7 @@
 `POST course/`
 ```
 {
-"title": "string",
+  "title": "string",
   "color": "#413312"
 }
 ```
