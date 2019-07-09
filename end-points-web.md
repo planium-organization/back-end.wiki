@@ -157,7 +157,7 @@
 }
 ```
 * get all students in a specific class of the logged in supervisor:
-## !!! needs attention
+`GET student/classId`
 
 ## Register
 ```
