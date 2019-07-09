@@ -100,7 +100,7 @@
 }
 ```
 * get all channelPosts of class with pagination:
-`GET channelPost/classId/page (0 based)/count`
+`GET channelPost/page (0 based)/count`
 
 ## entity: schoolClass
 ```
