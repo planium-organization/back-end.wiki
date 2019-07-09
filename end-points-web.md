@@ -125,6 +125,9 @@
 * get all schoolClasses of the logged in supervisor:
 `GET schoolClass/`
 
+* get all students in a specific class of the logged in supervisor:
+`GET schoolClass/classId/students`
+
 * create class
 `POST schoolClass/`
 ```
@@ -151,12 +154,9 @@
   "id": "guid",
   "name": "text",
   "schoolName": "text",
-  "major": "text",
-  "courseList": ["course"{}]
+  "major": "text"
 }
 ```
-* get all students in a specific class of the logged in supervisor:
-`GET classId/students`
 
 ## Register
 ```
