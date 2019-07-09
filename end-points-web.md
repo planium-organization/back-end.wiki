@@ -156,7 +156,7 @@
 }
 ```
 * get all students in a specific class of the logged in supervisor:
-`GET student/classId`
+`GET classId/students`
 
 ## Register
 ```
