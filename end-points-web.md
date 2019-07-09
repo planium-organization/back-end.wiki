@@ -103,16 +103,15 @@
 `GET channelPost/classId/page (0 based)/count`
 
 * create channelPost
-`POST channelPost/`
+`POST channelPost/classId`
 ```
 {
   "image": "text",
-  "text": "some text",
-  "classId": "guid",
+  "text": "some text"
 }
 ```
 * delete channelPost
-`DELETE channelPost/id`
+`DELETE channelPost/classId/id`
 
 ## entity: schoolClass
 ```
