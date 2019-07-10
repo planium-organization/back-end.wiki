@@ -136,12 +136,17 @@
 * leave class
 `DELETE schoolClass/`
 
+
 ## Register
 ```
 {
    "email": "string",
    "password": "string",
-   "role": "student"
+   "role": "student",
+   "userName": "string",
+   "firstName": "string",
+   "lastName": "string",
+   "image": "byte[]"
 }
 ```
 `POST /api/shared/account/register`
@@ -155,9 +160,6 @@
 ```
 `POST /api/shared/account/login`
 * test: `GET /api/shared/user/name`
-
-## Logout
-`POST /api/shared/account/logout`
 
 
 
