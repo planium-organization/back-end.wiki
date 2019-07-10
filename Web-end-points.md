@@ -163,22 +163,16 @@
 * get all analysis data within a range
 `GET analysis/studentId/date/range`
 
-## entity: student
-```
-{
-  "id": "guid",
-  "name": "text",
-  "schoolName": "text",
-  "major": "text"
-}
-```
-
 ## Register
 ```
 {
    "email": "string",
    "password": "string",
-   "role": "supervisor"
+   "role": "supervisor",
+   "userName": "string",
+   "firstName": "string",
+   "lastName": "string",
+   "image": "byte[]"
 }
 ```
 `POST /api/shared/account/register`
@@ -192,7 +186,4 @@
 ```
 `POST /api/shared/account/login`
 * test: `GET /api/shared/user/name`
-
-## Logout
-`POST /api/shared/account/logout`
 
